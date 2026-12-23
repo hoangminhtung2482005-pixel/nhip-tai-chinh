@@ -1,0 +1,6 @@
+confluent-kafka==2.16.2
+feedparser==6.0.14
+httpx==0.29.0
+plotly==6.9.0
+python-dotenv==1.2.4
+streamlit==1.69.0
